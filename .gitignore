@@ -1,0 +1,3 @@
+# Local databases and test caches
+*.sqlite
+.phpunit.result.cache
